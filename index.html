@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notes List</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>My Note List</h2>
+
+<div class="top-controls">
+    <input id="searchInput" placeholder="Search notes...">
+
+    <select id="filterSelect">
+        <option value="all">All</option>
+        <option value="done">Done</option>
+        <option value="active">Active</option>
+    </select>
+
+    <button id="darkToggle">🌙</button>
+</div>
+
+<div class="input-group">
+    <input type="text" id="noteInput" placeholder="Tambah catatan...">
+    <button onclick="addNote()">Tambah</button>
+</div>
+
+<ul id="noteList"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
